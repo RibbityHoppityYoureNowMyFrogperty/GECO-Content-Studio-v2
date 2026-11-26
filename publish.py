@@ -49,7 +49,30 @@ def send_email(to: str, subject: str, body: str, image: bytes | None = None) -> 
     msg.set_content(body)
     if image:
         msg.add_attachment(image, maintype="image", subtype="png", filename="image.png")
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
-        smtp.login(sender, secret("GMAIL_APP_PASSWORD").replace(" ", ""))
-        smtp.send_message(msg)
-    return f"Email sent to {to}"
+    password = secret("GMAIL_APP_PASSWORD").replace(" ", "")
+
+    def via_ssl():  # port 465: encrypted from the start
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
+            smtp.login(sender, password)
+            smtp.send_message(msg)
+
+    def via_starttls():  # port 587: starts plain, then switches to encryption
+        with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as smtp:
+            smtp.ehlo()
+            smtp.starttls()
+            smtp.ehlo()
+            smtp.login(sender, password)
+            smtp.send_message(msg)
+
+    errors = []
+    for port, attempt in ((465, via_ssl), (587, via_starttls)):
+        try:
+            attempt()
+            return f"Email sent to {to} (port {port})"
+        except smtplib.SMTPAuthenticationError:
+            raise RuntimeError("Gmail rejected the login. Check GMAIL_ADDRESS and the 16-letter "
+                               "GMAIL_APP_PASSWORD (2-Step Verification must be on).")
+        except (smtplib.SMTPException, OSError) as e:  # connection closed, timeout, blocked port...
+            errors.append(f"port {port}: {e or type(e).__name__}")
+    raise RuntimeError("Could not reach Gmail (" + "; ".join(errors) + "). The network or an antivirus "
+                       "'email shield' may be blocking email. Try another network, e.g. a phone hotspot.")
