@@ -1,5 +1,6 @@
 """Publishing: Telegram channel (platform 1) and Gmail (platform 2)."""
 import base64
+import json
 import smtplib
 from email.message import EmailMessage
 
@@ -31,6 +32,24 @@ def post_to_telegram(text: str, image: bytes | None = None) -> str:
             _telegram("sendPhoto", data={"chat_id": chat_id}, files={"photo": ("image.png", image)})
         _telegram("sendMessage", data={"chat_id": chat_id, "text": text[:TELEGRAM_TEXT_LIMIT]})
     return f"Posted to Telegram channel {chat_id}"
+
+
+DISCORD_TEXT_LIMIT = 2000  # Discord's limit per message
+
+
+def post_to_discord(text: str, image: bytes | None = None) -> str:
+    """Post text (and an optional image) to a Discord channel through its webhook link."""
+    url = secret("DISCORD_WEBHOOK_URL")
+    chunks = [text[i:i + DISCORD_TEXT_LIMIT] for i in range(0, len(text), DISCORD_TEXT_LIMIT)] or [""]
+    for i, chunk in enumerate(chunks):
+        if image and i == 0:  # first message carries the image
+            r = requests.post(url, timeout=30, data={"payload_json": json.dumps({"content": chunk})},
+                              files={"files[0]": ("image.png", image, "image/png")})
+        else:
+            r = requests.post(url, timeout=30, json={"content": chunk})
+        if r.status_code >= 300:
+            raise RuntimeError(f"Discord error {r.status_code}: {r.text[:300]}")
+    return "Posted to the Discord channel"
 
 
 def split_subject(email_text: str) -> tuple[str, str]:

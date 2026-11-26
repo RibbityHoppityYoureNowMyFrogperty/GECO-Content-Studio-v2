@@ -33,5 +33,6 @@ def key_status() -> dict:
         "Groq (backup text)": has("GROQ_API_KEY"),
         "Hugging Face (backup image)": has("HF_TOKEN"),
         "Telegram": has("TELEGRAM_BOT_TOKEN") and has("TELEGRAM_CHANNEL_ID"),
+        "Discord": has("DISCORD_WEBHOOK_URL"),
         "Email": has("BREVO_API_KEY") or (has("GMAIL_ADDRESS") and has("GMAIL_APP_PASSWORD")),
     }

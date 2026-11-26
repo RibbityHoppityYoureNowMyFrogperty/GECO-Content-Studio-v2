@@ -13,7 +13,7 @@ import storage
 from config import key_status
 from images import generate_image
 from llm import PROVIDERS, LLMError, generate
-from publish import post_to_telegram, send_email, split_subject
+from publish import post_to_discord, post_to_telegram, send_email, split_subject
 
 # Logo: put your company logo at assets/logo.png (and optionally a square
 # assets/logo_icon.png for the browser tab). If the files are missing, an icon is used instead.
@@ -246,7 +246,7 @@ with tab_convert:
 
 # ---------------------------------------------------------------- Tab 3: Publish
 with tab_publish:
-    col_tg, col_mail = st.columns(2)
+    col_tg, col_dc = st.columns(2)
 
     with col_tg:
         st.subheader(":material/campaign: Telegram channel")
@@ -268,6 +268,29 @@ with tab_publish:
             except Exception as e:
                 st.error(f"Telegram post failed: {e}")
 
+    with col_dc:
+        st.subheader(":material/forum: Discord channel")
+        dc_ready = status["Discord"]
+        if not dc_ready:
+            st.warning("Add DISCORD_WEBHOOK_URL to secrets.toml to enable.")
+        dc_choices = list(ss.outputs) or ["(generate something first)"]
+        dc_asset = st.selectbox("Post", dc_choices, key="dc_asset")
+        dc_text = output_text(dc_asset)
+        st.text_area("Preview", dc_text, height=180, disabled=True, key=f"dc_preview_{dc_asset}")
+        dc_image = st.checkbox("Attach the image", value=ss.image is not None, disabled=ss.image is None,
+                               key="dc_image")
+        if st.button("Post to Discord", disabled=not (dc_ready and dc_text)):
+            try:
+                with st.spinner("Posting…"):
+                    msg = post_to_discord(dc_text, ss.image if dc_image else None)
+                storage.add_entry("published", dc_asset, ss.outputs[dc_asset]["audience"],
+                                  ss.outputs[dc_asset]["by"], dc_text, platform="Discord")
+                st.success(msg)
+            except Exception as e:
+                st.error(f"Discord post failed: {e}")
+
+    st.divider()
+    col_mail, _ = st.columns(2)
     with col_mail:
         st.subheader(":material/mail: Email")
         mail_ready = status["Email"]
