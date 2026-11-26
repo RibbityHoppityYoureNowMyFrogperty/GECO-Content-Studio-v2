@@ -62,7 +62,10 @@ def social_ad(brief: str, audience: str, note: str) -> str:
     return (f"{_audience_block(audience, note)}\n\nBRIEF:\n{brief}\n\n"
             "Write one Facebook/Instagram ad for this audience.\n"
             "Format exactly:\nHEADLINE: <max 40 characters>\nPRIMARY TEXT: <max 125 characters>\n"
-            "DESCRIPTION: <max 30 characters>\nCALL TO ACTION BUTTON: <e.g. Shop now, Learn more, Order now>")
+            "DESCRIPTION: <max 30 characters>\n"
+            "CALL TO ACTION: <one full sentence telling the reader exactly what to do next, e.g. where or how "
+            "to order and by when. Use only links, phone numbers or places found in the brief or brand guide; "
+            "if none are given, write [website link] or [contact details] instead of inventing them.>")
 
 
 def seo_ideas(brief: str, audience: str, note: str) -> str:

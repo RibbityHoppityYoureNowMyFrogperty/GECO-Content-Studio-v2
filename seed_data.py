@@ -17,7 +17,7 @@ PRODUCTS = ["Guimaras Sunrise", "Benguet Highland", "Isla House Blend", "Isla Co
 SNIPPETS = {
     "LinkedIn post": "Roasted this week in Iloilo City: {p} is now on its way to {c} partners. #KapeIsla",
     "Sales email": "Subject: Fresh {p} for your team\n\nHi [First name], a short note about {p}... Salamat, The Kape Isla Team",
-    "Social ad": "HEADLINE: {p}, roasted this week\nPRIMARY TEXT: Small-batch, island-grown. Order today.\nCALL TO ACTION BUTTON: Order now",
+    "Social ad": "HEADLINE: {p}, roasted this week\nPRIMARY TEXT: Small-batch, island-grown. Order today.\nCALL TO ACTION: Order your bag today at [website link].",
     "SEO & A/B ideas": "SEO KEYWORDS: {p}, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery",
     "Image": "Warm photo of {p} on a wooden café counter, morning light, brown and green tones",
     "Converted: Telegram / Facebook post": "{p} just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!",

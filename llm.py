@@ -66,7 +66,7 @@ def _demo(prompt: str) -> str:
                 "to get real, brand-aware writing here.\n\nBest regards,\nThe Team")
     if "PRIMARY TEXT" in prompt:
         return ("HEADLINE: Demo ad headline\nPRIMARY TEXT: Demo mode ad text. Add an API key for real copy.\n"
-                "DESCRIPTION: Demo description\nCALL TO ACTION BUTTON: Learn more")
+                "DESCRIPTION: Demo description\nCALL TO ACTION: Demo mode: order today at [website link].")
     if "SEO KEYWORDS" in prompt:
         return ("SEO KEYWORDS: demo keyword 1, demo keyword 2, demo keyword 3\n"
                 "A/B HEADLINES:\nA: Demo headline one / B: Demo headline two - demo reason\n"
