@@ -269,10 +269,10 @@ with tab_publish:
                 st.error(f"Telegram post failed: {e}")
 
     with col_mail:
-        st.subheader(":material/mail: Email (Gmail)")
-        mail_ready = status["Gmail"]
+        st.subheader(":material/mail: Email")
+        mail_ready = status["Email"]
         if not mail_ready:
-            st.warning("Add GMAIL_ADDRESS and GMAIL_APP_PASSWORD to secrets.toml to enable.")
+            st.warning("Add BREVO_API_KEY (or GMAIL_ADDRESS and GMAIL_APP_PASSWORD) to secrets.toml to enable.")
         subject, body = split_subject(output_text("Sales email")) if "Sales email" in ss.outputs else ("", "")
         to = st.text_input("Send to", placeholder="name@example.com")
         subject = st.text_input("Subject", subject, key=f"mail_subject_{hash(subject)}")
@@ -284,7 +284,7 @@ with tab_publish:
                     msg = send_email(to, subject, body, ss.image if mail_image else None)
                 meta = ss.outputs.get("Sales email", {"audience": "", "by": ""})
                 storage.add_entry("published", "Sales email", meta["audience"], meta["by"],
-                                  f"Subject: {subject}\n\n{body}", platform=f"Gmail to {to}")
+                                  f"Subject: {subject}\n\n{body}", platform=f"Email to {to}")
                 st.success(msg)
             except Exception as e:
                 st.error(f"Email failed: {e}")

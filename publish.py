@@ -1,4 +1,5 @@
 """Publishing: Telegram channel (platform 1) and Gmail (platform 2)."""
+import base64
 import smtplib
 from email.message import EmailMessage
 
@@ -40,7 +41,28 @@ def split_subject(email_text: str) -> tuple[str, str]:
     return "A message from our team", email_text.strip()
 
 
+def _send_via_brevo(to: str, subject: str, body: str, image: bytes | None) -> str:
+    """Send through Brevo's web API (HTTPS, port 443). Works on networks that block email ports."""
+    payload = {
+        "sender": {"name": secret("EMAIL_SENDER_NAME") or "GECO Content Studio",
+                   "email": secret("BREVO_SENDER_EMAIL") or secret("GMAIL_ADDRESS")},
+        "to": [{"email": to}],
+        "subject": subject,
+        "textContent": body,
+    }
+    if image:
+        payload["attachment"] = [{"name": "image.png", "content": base64.b64encode(image).decode()}]
+    r = requests.post("https://api.brevo.com/v3/smtp/email", json=payload, timeout=30,
+                      headers={"api-key": secret("BREVO_API_KEY"), "accept": "application/json"})
+    if r.status_code >= 300:
+        raise RuntimeError(f"Brevo error {r.status_code}: {r.text[:300]}")
+    return f"Email sent to {to} (via Brevo)"
+
+
 def send_email(to: str, subject: str, body: str, image: bytes | None = None) -> str:
+    """Use Brevo if BREVO_API_KEY is set; otherwise send through Gmail's mail server."""
+    if secret("BREVO_API_KEY"):
+        return _send_via_brevo(to, subject, body, image)
     sender = secret("GMAIL_ADDRESS")
     msg = EmailMessage()
     msg["From"] = sender
