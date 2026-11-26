@@ -1,0 +1,135 @@
+/* GECO Content Studio styles. NAVY must match primaryColor in .streamlit/config.toml */
+:root {
+  --navy: #070F48;
+  --navy-hover: #1B2A8C;
+  --white: #FFFFFF;
+}
+
+/* ---------- Typing boxes (text inputs, text areas): white with black text ---------- */
+[data-testid="stMain"] [data-testid="stTextInputRootElement"],
+[data-testid="stMain"] [data-testid="stTextAreaRootElement"] {
+  background-color: var(--white) !important;
+  border: 1px solid #C9CDD8 !important;
+}
+[data-testid="stMain"] [data-testid="stTextInputRootElement"]:focus-within,
+[data-testid="stMain"] [data-testid="stTextAreaRootElement"]:focus-within {
+  border-color: var(--navy) !important;
+}
+[data-testid="stMain"] [data-testid="stTextInputRootElement"] input,
+[data-testid="stMain"] [data-testid="stTextAreaRootElement"] textarea {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  caret-color: #000000;
+}
+[data-testid="stMain"] [data-testid="stTextInputRootElement"] input::placeholder,
+[data-testid="stMain"] [data-testid="stTextAreaRootElement"] textarea::placeholder {
+  color: #8A8F9C !important;
+  -webkit-text-fill-color: #8A8F9C !important;
+}
+/* Read-only preview boxes: light grey so they look different from boxes you type in */
+[data-testid="stMain"] [data-testid="stTextAreaRootElement"]:has(textarea:disabled) {
+  background-color: #F4F5F9 !important;
+}
+[data-testid="stMain"] textarea:disabled {
+  color: #333333 !important;
+  -webkit-text-fill-color: #333333 !important;
+}
+
+/* ---------- Dropdowns and the "What to generate" box: navy with white text ---------- */
+[data-testid="stMain"] [data-testid="stSelectbox"] div[role="group"],
+[data-testid="stMain"] [data-testid="stMultiSelect"] div[role="group"] {
+  background-color: var(--navy) !important;
+  border-color: var(--navy) !important;
+}
+[data-testid="stMain"] [data-testid="stSelectbox"] div[role="group"] input,
+[data-testid="stMain"] [data-testid="stMultiSelect"] div[role="group"] input {
+  color: var(--white) !important;
+  -webkit-text-fill-color: var(--white) !important;
+  caret-color: var(--white);
+}
+[data-testid="stMain"] [data-testid="stSelectbox"] div[role="group"] input::placeholder,
+[data-testid="stMain"] [data-testid="stMultiSelect"] div[role="group"] input::placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.6) !important;
+}
+[data-testid="stMain"] [data-testid="stSelectbox"] div[role="group"] svg,
+[data-testid="stMain"] [data-testid="stMultiSelect"] div[role="group"] > button svg,
+[data-testid="stMain"] [data-testid="stMultiSelect"] div[role="group"] > div > button svg {
+  fill: var(--white) !important;
+  color: var(--white) !important;
+}
+
+/* ---------- "What to generate" tags: white with black text ---------- */
+[data-testid="stMain"] [data-testid="stMultiSelect"] [data-tag] {
+  background-color: var(--white) !important;
+  border: 1px solid var(--white) !important;
+}
+[data-testid="stMain"] [data-testid="stMultiSelect"] [data-tag] span,
+[data-testid="stMain"] [data-testid="stMultiSelect"] [data-tag] button,
+[data-testid="stMain"] [data-testid="stMultiSelect"] [data-tag] svg {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  fill: #000000 !important;
+}
+
+/* ---------- Buttons: smooth hover animation ---------- */
+button[data-testid^="stBaseButton"] {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+button[data-testid^="stBaseButton"]:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(7, 15, 72, 0.30);
+}
+button[data-testid^="stBaseButton"]:active:not(:disabled) {
+  transform: translateY(0) scale(0.97);
+  box-shadow: 0 2px 6px rgba(7, 15, 72, 0.25);
+}
+
+/* Main "Generate content" button (primary): navy, lighter on hover, with a light sweep */
+button[data-testid="stBaseButton-primary"] {
+  background-color: var(--navy) !important;
+  border-color: var(--navy) !important;
+  color: var(--white) !important;
+}
+button[data-testid="stBaseButton-primary"]:hover:not(:disabled) {
+  background-color: var(--navy-hover) !important;
+  border-color: var(--navy-hover) !important;
+}
+button[data-testid="stBaseButton-primary"]::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -75%;
+  width: 50%; height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+button[data-testid="stBaseButton-primary"]:hover:not(:disabled)::after {
+  animation: geco-sweep 0.7s ease;
+}
+@keyframes geco-sweep {
+  from { left: -75%; }
+  to   { left: 125%; }
+}
+
+/* Other buttons (Convert, Post, downloads): navy outline that fills on hover */
+[data-testid="stMain"] button[data-testid="stBaseButton-secondary"] {
+  border-color: var(--navy) !important;
+  color: var(--navy) !important;
+}
+[data-testid="stMain"] button[data-testid="stBaseButton-secondary"]:hover:not(:disabled) {
+  background-color: var(--navy) !important;
+  color: var(--white) !important;
+}
+[data-testid="stMain"] button[data-testid="stBaseButton-secondary"]:hover:not(:disabled) * {
+  color: var(--white) !important;
+}
+
+/* Respect users who turn off animations in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  button[data-testid^="stBaseButton"], button[data-testid^="stBaseButton"]::after {
+    transition: none !important; animation: none !important;
+  }
+}

@@ -1,0 +1,637 @@
+timestamp,action,asset_type,audience,written_by,platform,content
+2026-10-27 11:04:00,converted,Converted: Telegram / Facebook post,Corporate buyer,Gemini,,"Isla Cold Brew Concentrate just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!"
+2026-10-27 13:53:00,generated,Image,Corporate buyer,Pollinations,,"Warm photo of Isla House Blend on a wooden café counter, morning light, brown and green tones"
+2026-10-28 09:46:00,generated,Sales email,Café / restaurant owner,Gemini,,"Subject: Fresh Benguet Highland for your team
+
+Hi [First name], a short note about Benguet Highland... Salamat, The Kape Isla Team"
+2026-10-29 15:22:00,generated,SEO & A/B ideas,SME owner,Gemini,,"SEO KEYWORDS: Isla Cold Brew Concentrate, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-10-29 17:21:00,generated,SEO & A/B ideas,Café / restaurant owner,Gemini,,"SEO KEYWORDS: Isla House Blend, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-10-30 14:48:00,generated,Image,SME owner,Pollinations,,"Warm photo of Benguet Highland on a wooden café counter, morning light, brown and green tones"
+2026-10-31 10:16:00,published,Converted: Telegram / Facebook post,SME owner,Gemini,Telegram,"Guimaras Sunrise just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!"
+2026-10-31 13:56:00,converted,Converted: Telegram / Facebook post,Gen Z consumer,Groq,,"Guimaras Sunrise just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!"
+2026-11-01 13:00:00,generated,Social ad,Gen Z consumer,Gemini,,"HEADLINE: Isla Cold Brew Concentrate, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-02 13:56:00,generated,Social ad,Gen Z consumer,Gemini,,"HEADLINE: Benguet Highland, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-03 15:35:00,generated,Sales email,Café / restaurant owner,Gemini,,"Subject: Fresh Benguet Highland for your team
+
+Hi [First name], a short note about Benguet Highland... Salamat, The Kape Isla Team"
+2026-11-03 13:40:00,generated,Social ad,Gen Z consumer,Gemini,,"HEADLINE: Guimaras Sunrise, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-04 12:29:00,generated,Social ad,SME owner,Groq,,"HEADLINE: Office Subscription, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-05 12:13:00,generated,Image,SME owner,Pollinations,,"Warm photo of Guimaras Sunrise on a wooden café counter, morning light, brown and green tones"
+2026-11-05 08:37:00,generated,Image,SME owner,Pollinations,,"Warm photo of Office Subscription on a wooden café counter, morning light, brown and green tones"
+2026-11-06 17:54:00,generated,Social ad,Corporate buyer,Gemini,,"HEADLINE: Benguet Highland, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-07 15:47:00,generated,Image,Gen Z consumer,Pollinations,,"Warm photo of Isla Cold Brew Concentrate on a wooden café counter, morning light, brown and green tones"
+2026-11-07 11:24:00,generated,Sales email,SME owner,Gemini,,"Subject: Fresh Isla House Blend for your team
+
+Hi [First name], a short note about Isla House Blend... Salamat, The Kape Isla Team"
+2026-11-08 13:02:00,generated,Social ad,SME owner,Gemini,,"HEADLINE: Isla Cold Brew Concentrate, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-09 15:38:00,published,LinkedIn post,Café / restaurant owner,Groq,Telegram,Roasted this week in Iloilo City: Isla House Blend is now on its way to café partners. #KapeIsla
+2026-11-10 08:42:00,generated,Sales email,Corporate buyer,Groq,,"Subject: Fresh Office Subscription for your team
+
+Hi [First name], a short note about Office Subscription... Salamat, The Kape Isla Team"
+2026-11-10 11:53:00,generated,Social ad,Gen Z consumer,Groq,,"HEADLINE: Office Subscription, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-11 13:36:00,converted,Converted: Telegram / Facebook post,Café / restaurant owner,Gemini,,"Benguet Highland just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!"
+2026-11-12 13:19:00,published,LinkedIn post,SME owner,Gemini,Telegram,Roasted this week in Iloilo City: Isla Cold Brew Concentrate is now on its way to café partners. #KapeIsla
+2026-11-12 11:10:00,published,LinkedIn post,SME owner,Gemini,Telegram,Roasted this week in Iloilo City: Isla Cold Brew Concentrate is now on its way to café partners. #KapeIsla
+2026-11-13 17:03:00,generated,SEO & A/B ideas,Gen Z consumer,Gemini,,"SEO KEYWORDS: Guimaras Sunrise, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-11-14 16:38:00,generated,Image,SME owner,Pollinations,,"Warm photo of Benguet Highland on a wooden café counter, morning light, brown and green tones"
+2026-11-14 16:13:00,generated,SEO & A/B ideas,Corporate buyer,Groq,,"SEO KEYWORDS: Isla House Blend, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-11-15 16:12:00,published,Sales email,SME owner,Gemini,Gmail to buyer@example.com,"Subject: Fresh Benguet Highland for your team
+
+Hi [First name], a short note about Benguet Highland... Salamat, The Kape Isla Team"
+2026-11-16 11:38:00,generated,SEO & A/B ideas,SME owner,Gemini,,"SEO KEYWORDS: Isla House Blend, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-11-17 17:31:00,published,Converted: Telegram / Facebook post,Café / restaurant owner,Gemini,Telegram,"Guimaras Sunrise just landed ☕ Roasted Thursday, yours by Saturday. Kape ta!"
+2026-11-17 15:59:00,generated,LinkedIn post,Corporate buyer,Gemini,,Roasted this week in Iloilo City: Benguet Highland is now on its way to retail partners. #KapeIsla
+2026-11-18 13:39:00,generated,Image,Gen Z consumer,Pollinations,,"Warm photo of Office Subscription on a wooden café counter, morning light, brown and green tones"
+2026-11-19 15:19:00,generated,SEO & A/B ideas,Corporate buyer,Groq,,"SEO KEYWORDS: Isla House Blend, Iloilo coffee, fresh coffee beans, Western Visayas coffee delivery"
+2026-11-19 11:46:00,generated,Image,Café / restaurant owner,Pollinations,,"Warm photo of Benguet Highland on a wooden café counter, morning light, brown and green tones"
+2026-11-20 14:31:00,generated,LinkedIn post,Corporate buyer,Gemini,,Roasted this week in Iloilo City: Isla House Blend is now on its way to office partners. #KapeIsla
+2026-11-21 09:33:00,generated,Social ad,Café / restaurant owner,Groq,,"HEADLINE: Guimaras Sunrise, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-21 12:59:00,generated,LinkedIn post,Gen Z consumer,Gemini,,Roasted this week in Iloilo City: Guimaras Sunrise is now on its way to café partners. #KapeIsla
+2026-11-22 17:52:00,generated,Sales email,Corporate buyer,Groq,,"Subject: Fresh Benguet Highland for your team
+
+Hi [First name], a short note about Benguet Highland... Salamat, The Kape Isla Team"
+2026-11-23 10:41:00,generated,Social ad,SME owner,Gemini,,"HEADLINE: Isla House Blend, roasted this week
+PRIMARY TEXT: Small-batch, island-grown. Order today.
+CALL TO ACTION BUTTON: Order now"
+2026-11-25 10:00:04,generated,LinkedIn post,SME owner,Gemini,,"Running a busy café or office in Western Visayas is tough work. You need to keep your customers and team happy without spending all day on prep. 
+
+Meet the newest addition to our lineup: Isla Cold Brew Concentrate. 
+
+We roast and brew it right here in Iloilo City using our Guimaras Sunrise beans, steeped for 18 hours. Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix one part concentrate to two parts water or milk. No special equipment needed, and zero waiting time for your customers. 
+
+We know the holidays are your busiest season. That is why we have a special launch offer. Buy two bottles and get free delivery anywhere in Western Visayas. This offer runs until 31 December 2026. 
+
+Stock up for your shop or office today and serve honest, island-grown coffee with zero fuss. 
+
+Send us a direct message to place your order for December.
+
+#KapeIsla #ColdBrew #IlonggoCoffee #SmallBatch #SupportLocalPH"
+2026-11-25 10:00:05,generated,Sales email,SME owner,Gemini,,"Subject: Quick question for Bayfront Café Group: cold brew made easy
+
+Hi Maria,
+
+Adding cold brew to your menu does not have to mean extra hours in the kitchen. 
+
+Our new Isla Cold Brew Concentrate is brewed right here in Iloilo using our Guimaras Sunrise beans, steeped for 18 hours. Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix one part concentrate to two parts water or milk. It is fresh, consistent, and quick to serve during your busy holiday rushes.
+
+For the holidays, buy 2 bottles and get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Shall we drop off a 1 L bottle for your team to test this week?
+
+Salamat,
+The Kape Isla Team"
+2026-11-25 10:00:06,generated,Social ad,SME owner,Gemini,,"HEADLINE: Cold brew for your café
+PRIMARY TEXT: Brewed in Iloilo using Guimaras Sunrise beans. 1 L makes 8 glasses. PHP 380. Buy 2 bottles, get free delivery until 31 December 2026.
+DESCRIPTION: Fresh and honest
+CALL TO ACTION BUTTON: Order now"
+2026-11-25 10:00:08,generated,SEO & A/B ideas,SME owner,Gemini,,"cold brew concentrate Philippines, wholesale cold brew, Iloilo coffee, cold brew for cafes, island-grown coffee, bulk cold brew bottle, Kape Isla, Philippine coffee supplier
+
+Headline A: Add cold brew to your café menu in one minute
+Headline B: Isla Cold Brew Concentrate is here
+Reason: Headline A highlights a practical benefit for business owners, while Headline B is a direct product introduction.
+
+Headline A: Skip the brewing process and serve honest local coffee
+Headline B: 1 L of cold brew concentrate for PHP 380
+Reason: Headline A focuses on saving time for busy staff, whereas Headline B leads with clear pricing.
+
+Headline A: Stock Isla Cold Brew Concentrate for the holidays
+Headline B: Buy 2 bottles and get free delivery in Western Visayas
+Reason: Headline A targets the holiday season demand, while Headline B uses the launch discount as the main hook.
+
+Boost your café or office menu with our new Isla Cold Brew Concentrate, made from Guimaras Sunrise beans. Order by 31 December 2026 for free delivery in Western Visayas."
+2026-11-25 10:00:22,generated,Image,SME owner,Saved fallback image,,"A 1-liter glass bottle of cold brew concentrate on a wooden table in a bright Iloilo café. Natural morning light, warm Kape Brown and Sand Cream tones, Palay Green leaves in the background. Real hands pouring water into a glass. Real people setting, no stock-photo smiles, no logos."
+2026-11-25 10:02:50,generated,LinkedIn post,SME owner,Gemini,,"Looking to boost your café or office pantry offerings this holiday season without the hassle? 
+
+Meet Isla Cold Brew Concentrate. Crafted from Guimaras Sunrise beans and steeped for 18 hours, it is proudly roasted and brewed in Iloilo to deliver fresh, premium coffee every time. 
+
+Each 1-liter bottle costs only PHP 380 and makes 8 glasses. Just mix 1 part concentrate to 2 parts water or milk. It is a practical, cost-conscious choice that saves you time and delivers a quick return on investment for your business. 
+
+To help you get started for the holidays, we have a special launch offer. Buy 2 bottles and get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Stock up for your customers and team starting 1 December 2026. Send us a message today to secure your bottles and set up your account.
+
+#IslaColdBrew #IloiloCoffee #SMEphilippines #CafeSupplier #ColdBrewConcentrate"
+2026-11-25 10:02:52,generated,Sales email,SME owner,Gemini,,"Subject: Boost your holiday beverage menu with Isla Cold Brew Concentrate
+
+Hi Maria,
+
+Looking for a practical way to boost your holiday menu and profit margins without adding prep time? 
+
+Introducing Isla Cold Brew Concentrate, made from Guimaras Sunrise beans and steeped 18 hours. Roasted and brewed fresh in Iloilo, our 1 L bottle costs just PHP 380 and makes 8 glasses by simply mixing 1 part concentrate to 2 parts water or milk. It gives you a quick return on investment with zero brewing equipment needed.
+
+For our December launch, buy 2 bottles and get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Let us help you serve fresh, premium coffee this holiday season while keeping costs low. 
+
+Reply to this email to place your initial order today.
+
+Best regards,
+The Isla Team"
+2026-11-25 10:02:53,generated,Social ad,SME owner,Gemini,,"HEADLINE: Boost office morale with Isla
+PRIMARY TEXT: Guimaras Sunrise beans, steeped 18 hours. 1L for PHP 380 makes 8 glasses. Order now!
+DESCRIPTION: Roasted and brewed in Iloilo
+CALL TO ACTION BUTTON: Order now"
+2026-11-25 10:02:59,generated,SEO & A/B ideas,SME owner,Gemini,,"Isla Cold Brew Concentrate, Guimaras Sunrise beans, cold brew Iloilo, 1L cold brew bottle, wholesale cold brew Philippines, office coffee supplier Iloilo, café coffee supplier Western Visayas, bulk cold brew concentrate
+
+Headline A: Upgrade Your Office Coffee With Isla Cold Brew Concentrate
+Headline B: Boost Café Profits Fast With Isla Cold Brew Concentrate
+Reason: Tests whether productivity for offices or profit margins for cafés drives more interest.
+
+Headline A: Premium Cold Brew Made Simple for Your Business
+Headline B: Serve Fresh Guimaras Sunrise Cold Brew in Seconds
+Reason: Compares a general operational benefit against a specific flavor and speed hook.
+
+Headline A: Launch Offer: Free Delivery on Isla Cold Brew in Western Visayas
+Headline B: Save on Quality Cold Brew This Holiday Season
+Reason: Pitches a direct logistical incentive against a seasonal cost-saving angle.
+
+Upgrade your SME with Isla Cold Brew Concentrate. Roasted and brewed in Iloilo from Guimaras Sunrise beans. Order by December 31 for free delivery in Western Visayas."
+2026-11-25 10:03:06,generated,Image,SME owner,Pollinations,,"A clean 1 L glass bottle of cold brew concentrate on a modern wooden office desk in an Iloilo café. Beside it are two glasses of iced coffee. Bright morning natural light highlighting the amber liquid. Warm earth tones and vibrant green accents. Professional commercial photography style, crisp focus, minimalist background."
+2026-11-25 10:12:31,generated,LinkedIn post,SME owner,Groq,,"Boost your office or café menu with a coffee that’s ready in seconds and delights every palate.  
+
+Introducing Isla Cold Brew Concentrate – a 1 L bottle for just PHP 380, crafted from Guimaras Sunrise beans, roasted and brewed right here in Iloilo. After an 18‑hour steep, each bottle yields eight smooth glasses (1 part concentrate to 2 parts water or milk), perfect for busy mornings, afternoon breaks, or holiday gatherings.  
+
+Launch offer: buy any two bottles and enjoy free delivery anywhere in Western Visayas, valid through 31 December 2026.  
+
+Give your team or customers a fresh, premium coffee experience without the hassle or extra cost.  
+
+Ready to stock up? Send us a message or email today and secure your supply before the holiday rush.  
+
+#ColdBrew #PhilippineCoffee #SME #WesternVisayas #HolidayRefresh"
+2026-11-25 10:12:38,generated,Image,SME owner,Pollinations,,"A sleek 1 L glass bottle of cold brew concentrate on a modern wooden office desk in an Iloilo SME office. Bright natural morning lighting, warm golden tones reflecting Guimaras sunrise. Clean, minimalist commercial photography style, professional and inviting atmosphere, no text or logos."
+2026-11-25 10:36:22,generated,LinkedIn post,SME owner,Gemini,,"Busy office or café? We have good news for your team and your customers.
+
+Our new Isla Cold Brew Concentrate is here just in time for the holidays. It is roasted and brewed right here in Iloilo City using our island-grown Guimaras Sunrise beans, steeped for 18 hours for a smooth, honest cup.
+
+Each 1 litre bottle costs PHP 380 and makes 8 glasses. Just mix 1 part concentrate to 2 parts water or milk. No complicated equipment needed. It saves you time, keeps your staff efficient, and gives your customers a great drink without the hassle.
+
+We have a special launch offer for you. Buy 2 bottles and get free delivery anywhere in Western Visayas. This offer runs until 31 December 2026. 
+
+Order your bottles today through our online shop or send us a message to stock it for your business.
+
+#KapeIsla #ColdBrew #IlonggoCoffee #SmallBatch #SupportLocalPH"
+2026-11-25 10:37:03,generated,LinkedIn post,SME owner,Gemini,,"Looking for a smart way to upgrade your café menu or office pantry this holiday season without inflating your costs?
+
+Meet Isla Cold Brew Concentrate. Crafted from Guimaras Sunrise beans and steeped for 18 hours, our 1 L bottle is roasted and brewed right here in Iloilo. It brings fresh, premium coffee to your customers or team with zero fuss.
+
+One bottle gives you 8 glasses. Just mix 1 part concentrate to 2 parts water or milk. At only PHP 380 per bottle, it is a practical, cost-conscious choice that delivers a quick return on investment.
+
+To celebrate our launch on 1 December 2026, we have a special holiday offer. Buy 2 bottles and get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Let us help you serve better coffee this December. Contact us today to place your order or stock Isla Cold Brew Concentrate in your business.
+
+#IslaColdBrew #IloiloCoffee #SMEPhilippines #ColdBrewConcentrate #WesternVisayasBusiness"
+2026-11-25 10:37:04,generated,Sales email,SME owner,Gemini,,"Subject: Boost your holiday menu profits with Isla Cold Brew Concentrate
+
+Hi Maria,
+
+Looking for a practical way to boost your holiday drink sales without adding kitchen prep time? 
+
+Isla Cold Brew Concentrate is crafted for busy cafes like yours. Roasted and brewed in Iloilo using Guimaras Sunrise beans and steeped for 18 hours, our 1 L bottle costs just PHP 380 and makes 8 delicious glasses by simply mixing 1 part concentrate to 2 parts water or milk. It is a fresh, cost-conscious solution that delivers a quick return on investment.
+
+Order by 31 December 2026 to enjoy our launch offer: buy 2 bottles and get free delivery anywhere in Western Visayas. 
+
+Reply to this email to stock Isla Cold Brew in your cafes today.
+
+Best regards,
+The Isla Cold Brew Team"
+2026-11-25 10:37:13,generated,Image,SME owner,Pollinations,,"A sleek 1 L bottle of cold brew concentrate on a modern office desk next to a glass of iced coffee. Bright, natural morning lighting coming through a clean window. Professional, minimalist setting in a Philippine SME office. Warm wood tones, soft greens, and natural light. Clean, crisp commercial photography style, shallow depth of field, high resolution, photorealistic."
+2026-11-25 10:37:14,generated,SEO & A/B ideas,SME owner,Gemini,,"Isla Cold Brew Concentrate, Guimaras Sunrise beans, cold brew wholesale Philippines, Iloilo coffee supplier, 1L cold brew bottle, bulk cold brew for offices, café coffee supply Western Visayas, buy cold brew concentrate
+
+Headline A: Boost Your Café Menu This Holiday Season with Isla Cold Brew Concentrate
+Headline B: Serve Premium Guimaras Sunrise Cold Brew in Your Office or Café Fast
+Reason: Comparing a seasonal café angle against an office productivity angle to see which resonates better with SME owners.
+
+Headline A: Cut Prep Time and Cost with Our 1L Cold Brew Concentrate at PHP 380
+Headline B: Make 8 Great Glasses from Every Bottle of Isla Cold Brew Concentrate
+Reason: Testing the direct cost-saving appeal against the high-yield practical benefit of the product.
+
+Headline A: Launch Special: Buy 2 Bottles and Get Free Delivery in Western Visayas
+Headline B: Stock Isla Cold Brew Roasted and Brewed in Iloilo by December 1 2026
+Reason: Comparing the urgency of the limited-time delivery promo with the local pride of Iloilo craftsmanship.
+
+Boost your SME café or office with Isla Cold Brew Concentrate. Roasted and brewed in Iloilo using Guimaras Sunrise beans. Order now!"
+2026-11-25 10:37:15,generated,Social ad,SME owner,Gemini,,"HEADLINE: Boost café sales this holiday
+PRIMARY TEXT: Isla Cold Brew Concentrate. PHP 380 per 1 L bottle. Made from Guimaras Sunrise beans, steeped 18 hours, roasted and brewed in Iloilo.
+DESCRIPTION: Buy 2 bottles, free delivery
+CALL TO ACTION BUTTON: Order now"
+2026-11-25 10:38:51,generated,LinkedIn post,SME owner,Gemini,,"Give your customers a better coffee option this holiday season without adding extra work for your staff.
+
+Our new Isla Cold Brew Concentrate is here. It is roasted and brewed right here in Iloilo using our Guimaras Sunrise beans, steeped for 18 hours to bring out smooth notes of mango and cocoa. 
+
+Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix one part concentrate to two parts water or milk. No special equipment needed, no long training required, and zero wasted time during your busiest hours. 
+
+To help your business through the holiday rush, we have a launch offer. Buy 2 bottles and get free delivery anywhere in Western Visayas. This offer is valid until 31 December 2026. 
+
+Stock up for your café or office before the holiday rush begins. Send us a message today to place your order.
+
+#KapeIsla #IlonggoCoffee #ColdBrew #SmallBatch #SupportLocalPH"
+2026-11-25 10:38:53,generated,Sales email,SME owner,Gemini,,"Subject: New Isla Cold Brew Concentrate for Bayfront Café Group
+
+Hi Maria,
+
+The holidays are coming fast. Does your team have a cold drink ready that needs zero brewing time?
+
+Our new Isla Cold Brew Concentrate is made from Guimaras Sunrise beans, steeped 18 hours right here in Iloilo. Each 1 L bottle costs PHP 380 and makes 8 glasses when you mix 1 part concentrate to 2 parts water or milk. That means quick service and steady margins for Bayfront Café Group.
+
+It is fresh, honest, island-grown coffee designed to make your daily operations simple. 
+
+Order two bottles before December 31, 2026, and get free delivery anywhere in Western Visayas. 
+
+Reply to this email to add a case to your next weekly delivery.
+
+Salamat, The Kape Isla Team"
+2026-11-25 10:39:01,generated,Image,SME owner,Pollinations,,"A 1 L glass bottle of cold brew concentrate on a wooden surface in a bright Iloilo café. Warm natural light. Kape Brown and Palay Green tones with Sand Cream background. Real hands pouring water into a glass. Philippine island landscape through the window. Real people, no stock-photo smiles, no neon."
+2026-11-25 10:39:03,generated,SEO & A/B ideas,SME owner,Gemini,,"SEO KEYWORDS:
+cold brew concentrate Philippines, wholesale cold brew Western Visayas, Iloilo coffee supplier, bulk cold brew bottles, café cold brew supplier Iloilo, Philippine coffee beans, local cold brew concentrate, Kape Isla wholesale
+
+A/B HEADLINES:
+A: Serve local cold brew in your café this December
+B: Save time with Isla Cold Brew Concentrate for your business
+Reason: Tests whether cafés prefer a local product angle or an operational efficiency angle.
+
+A: Isla Cold Brew Concentrate is here for the holidays
+B: Add Iloilo-made cold brew to your holiday menu
+Reason: Compares a general launch announcement with a specific menu-focused benefit for SME owners.
+
+A: Buy two bottles and get free delivery in Western Visayas
+B: Stock up on island-grown cold brew with free regional delivery
+Reason: Measures if business owners respond better to a direct shipping offer or a product-focused incentive.
+
+META DESCRIPTION:
+Boost your café menu this December with Isla Cold Brew Concentrate. Made in Iloilo from Guimaras Sunrise beans. Free delivery on two or more bottles."
+2026-11-25 10:39:04,generated,Social ad,SME owner,Gemini,,"HEADLINE: Cold brew for your café
+PRIMARY TEXT: Brewed in Iloilo using Guimaras Sunrise beans. Makes 8 glasses per 1 L bottle. PHP 380.
+DESCRIPTION: Buy 2 bottles, get free delivery
+CALL TO ACTION BUTTON: Order now"
+2026-11-25 11:47:39,generated,LinkedIn post,SME owner,Gemini,,"Want to add cold brew to your café or office menu without buying extra equipment? 
+
+Meet the Isla Cold Brew Concentrate. We roast and brew it right here in Iloilo City using our Guimaras Sunrise beans. We steep the beans for 18 hours so you get a smooth, ready-to-serve drink with notes of mango and cocoa. 
+
+Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix one part concentrate to two parts water or milk. It is a simple way to serve quality coffee to your customers or team while keeping your prep time down. 
+
+For the holidays, we have a launch offer. Buy 2 bottles and get free delivery anywhere in Western Visayas. This offer runs until 31 December 2026. 
+
+Stock up for the holiday rush and give your business a fresh, profitable addition. 
+
+Send us a message to order your bottles today. 
+
+#KapeIsla #ColdBrew #IlonggoBusiness #SmallBatch #LocalCoffee"
+2026-11-25 11:47:41,generated,Sales email,SME owner,Gemini,,"Subject: New Isla Cold Brew Concentrate for Bayfront Café Group
+
+Hi Maria,
+
+The holidays are coming, and your customers will be looking for quick, cold drinks. We have something new for your menu. 
+
+Our Isla Cold Brew Concentrate is made from Guimaras Sunrise beans, steeped 18 hours, and brewed right here in Iloilo City. Each 1-liter bottle costs PHP 380 and makes 8 glasses when you mix one part concentrate to two parts water or milk. It saves you prep time and labour costs during the busy season.
+
+Try it in your shops this December. If you buy two bottles, you get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Reply to this email to order your first bottles today.
+
+Salamat, The Kape Isla Team"
+2026-11-25 11:47:48,generated,Image,SME owner,Pollinations,,A 1 L glass bottle of cold brew concentrate on a wooden surface in a bright Iloilo City café. Real hands pouring milk into a glass. Warm natural light. Kape Brown and Palay Green tones with Sand Cream background. Philippine island landscape in the soft-focus background. No text or logos.
+2026-11-25 11:47:49,generated,SEO & A/B ideas,SME owner,Gemini,,"cold brew concentrate, wholesale coffee Iloilo, Philippine coffee, island-grown coffee, cold brew bottle, Ilonggo coffee, small-batch cold brew, Guimaras coffee
+
+A: Serve great cold brew without the extra equipment
+B: Skip the espresso machine and save time with Isla Cold Brew Concentrate
+Reason: These headlines focus on the practical business benefits of saving time and equipment costs.
+
+A: Isla Cold Brew Concentrate for your café menu
+B: Add ready-to-serve cold brew to your drinks list in December
+Reason: These headlines address SME owners looking for new menu items for the holidays.
+
+A: Buy two bottles and get free delivery in Western Visayas until December 31
+B: Stock up on Isla Cold Brew Concentrate with free regional delivery this month
+Reason: These headlines highlight the launch offer and delivery terms to encourage bulk ordering.
+
+Add Isla Cold Brew Concentrate to your café menu this December. Made from Guimaras Sunrise beans in Iloilo City. Free delivery on two or more bottles until Dec 31."
+2026-11-25 11:47:50,generated,Social ad,SME owner,Gemini,,"HEADLINE: Isla Cold Brew Concentrate
+PRIMARY TEXT: Made in Iloilo from Guimaras Sunrise beans. 1 L makes 8 glasses for PHP 380. Buy 2 bottles, get free delivery until Dec 31!
+DESCRIPTION: Fresh cold brew for your shop
+CALL TO ACTION BUTTON: Order now"
+2026-11-26 09:45:09,generated,LinkedIn post,Hotel purchasing manager,Gemini,,"Your guests in Mindanao deserve skincare made for our climate, not imported formulas designed for cold winters. 
+
+Halina Skin Lab creates gentle, fragrance-free skincare using Filipino ingredients like malunggay, calamansi, and virgin coconut oil. Our products are lightweight and built for hot, humid weather, making them a thoughtful addition to guest rooms or hotel gift shops. 
+
+We are expanding our wholesale partnerships across Mindanao and looking to work with quality properties like yours. 
+
+Our wholesale offer includes a 35% margin for stores, with a minimum order of just 24 units per product. Plus, you will receive a free display stand for your first order. 
+
+Our range is already trusted by 12 partner pharmacies in the Visayas, and our Everyday Sunscreen SPF 50 PA++++ is a favorite for steady monthly reorders. 
+
+Let us bring gentle, local skincare to your guests. Reach out to discuss bulk pricing and reliable delivery before 31 March 2027.
+
+#HalinaSkinLab #HotelSkincare #MadeInCebu #SkincarePH #MindanaoHotels"
+2026-11-26 09:45:11,generated,Sales email,Hotel purchasing manager,Gemini,,"Subject: Halina Skin Lab wholesale partnership for your Davao properties
+
+Hi Maria,
+
+Managing guest amenities for a 100-room property in a humid climate is tough. Guests want lightweight, fragrance-free skincare that feels good all day. 
+
+Halina Skin Lab is made in Cebu with Filipino ingredients like calamansi and virgin coconut oil. We are dermatologist-tested and built specifically for humid weather. 
+
+We currently partner with 12 pharmacies in the Visayas, and our Everyday Sunscreen is a reliable favorite for daily reorders. 
+
+For new partners, we offer a 35% margin with a minimum order of 24 units per product, plus a free display stand for your first order. 
+
+Reply to this email to discuss bulk pricing and delivery for your properties. 
+
+Salamat,
+The Halina Skin Lab Team"
+2026-11-26 09:45:12,generated,Social ad,Hotel purchasing manager,Gemini,,"HEADLINE: Partner with Halina Skin Lab
+PRIMARY TEXT: Gentle skincare made for humid weather. 35% margin for store partners. Join our growing network today.
+DESCRIPTION: Filipino ingredients
+CALL TO ACTION BUTTON: Learn more"
+2026-11-26 09:45:15,generated,SEO & A/B ideas,Hotel purchasing manager,Gemini,,"SEO KEYWORDS: Halina Skin Lab wholesale, Filipino skincare distributor, bulk skincare Philippines, fragrance-free skincare wholesale, Cebu skincare brand, pharmacy wholesale partner, natural skincare supplier, sensitive skin products wholesale
+
+A/B HEADLINES:
+Headline A: Partner with Halina Skin Lab for your store
+Headline B: Grow your pharmacy sales with Halina Skin Lab
+Reason: Tests direct partnership appeal versus sales growth appeal for store owners.
+
+Headline A: Filipino skincare made for humid weather
+Headline B: Fragrance-free skincare for sensitive skin
+Reason: Compares regional climate positioning with skin-type positioning.
+
+Headline A: Join our Visayas pharmacy network today
+Headline B: New wholesale opportunities in Mindanao and Visayas
+Reason: Compares geographic expansion framing with current network proof.
+
+META DESCRIPTION: Partner with Halina Skin Lab. Gentle, fragrance-free skincare made in Cebu for humid weather. Wholesale opportunities available for pharmacies."
+2026-11-26 09:45:22,generated,Image,Hotel purchasing manager,Pollinations,,"A clean bathroom shelf with a product display stand holding gentle skincare bottles, set against a soft sand background with calamansi green leaves and fresh citrus slices, bright natural daylight, clean and calm style, no text, no logos"
+2026-11-26 09:58:45,generated,LinkedIn post,SME owner,Gemini,,"Looking for a practical holiday gift or retail addition that makes sense for your customers this season?
+
+At Halina Skin Lab, we make gentle, fragrance-free skincare specifically for humid weather in the Philippines. We use local ingredients like malunggay and virgin coconut oil, and everything is tested by dermatologists. 
+
+For the holidays, we put together our Starter Kit. It includes our Gentle Coconut Cleanser, Malunggay Barrier Moisturizer, and Everyday Sunscreen SPF 50 PA++++. 
+
+The bundle is priced at PHP 1,299, saving your customers money compared to buying the items separately at PHP [placeholder]. Every kit ordered between 1 and 20 December 2026 also comes with a free holiday gift box and free shipping anywhere in the Philippines. 
+
+Our goal is to help you offer simple, everyday essentials that your buyers actually use. 
+
+Send us a message to stock the Starter Kit in your store or place your holiday order by 20 December 2026.
+
+#HalinaSkinLab #SMEPhilippines #LocalBusinessPH #SkincarePH"
+2026-11-26 09:58:49,generated,Sales email,SME owner,Gemini,,"Subject: Holiday stock for Beauty and the Beast: Starter Kit
+
+Hi Charlie,
+
+With the holiday rush starting, your customers are looking for practical, easy gifts that work well in our humid weather. 
+
+We would love to feature the Halina Skin Lab Starter Kit at Beauty and the Beast this December. The set includes our Gentle Coconut Cleanser, Malunggay Barrier Moisturizer, and Everyday Sunscreen SPF 50. All products are fragrance-free and made with Filipino ingredients. 
+
+The Starter Kit is priced at PHP 1,299, compared to PHP 1,447 if bought separately. Every kit also comes with a free holiday gift box and free shipping within the Philippines for orders placed from 1 to 20 December 2026. 
+
+Reply to this email to confirm your holiday stock order.
+
+Salamat,
+The Halina Skin Lab Team"
+2026-11-26 09:58:54,generated,Social ad,SME owner,Gemini,,"HEADLINE: Holiday Starter Kit
+PRIMARY TEXT: Fragrance-free skincare for humid weather. Get the kit for PHP 1,299 with free shipping until 20 December 2026.
+DESCRIPTION: Free holiday gift box
+CALL TO ACTION BUTTON: Shop now"
+2026-11-26 09:58:58,generated,SEO & A/B ideas,SME owner,Gemini,,"SEO KEYWORDS:
+fragrance free skincare Philippines, Starter Kit Halina Skin Lab, gentle skincare for humid weather, Filipino ingredients skincare, Malunggay Barrier Moisturizer, Everyday Sunscreen SPF 50, Calamansi Glow Serum, sensitive skin skincare Cebu
+
+A/B HEADLINES:
+A: Holiday Starter Kit for PHP 1,299
+B: Get three everyday essentials in one holiday set
+Reason: Tests price clarity against value framing for busy buyers.
+
+A: Skincare made for humid weather
+B: Gentle, fragrance-free skincare for the holidays
+Reason: Compares climate-specific benefits with seasonal gifting appeal.
+
+A: Save on our three bestsellers in December
+B: Free holiday gift box and shipping until 20 December 2026
+Reason: Pits general savings against a specific deadline and free shipping offer.
+
+META DESCRIPTION:
+Get the Halina Skin Lab Holiday Starter Kit for PHP 1,299. Gentle, fragrance-free skincare made for humid weather. Free shipping until 20 December 2026."
+2026-11-26 09:59:05,generated,Image,SME owner,Pollinations,,"Clean bright photo of a Starter Kit set with Gentle Coconut Cleanser, Malunggay Barrier Moisturizer, and Everyday Sunscreen SPF 50 on a simple bathroom shelf. Real skin texture context, fresh green leaves and citrus slices nearby. Natural daylight, Kalamansi Green and Soft Sand tones, Deep Teal accents. Clean, calm, minimal aesthetic, no text or logos."
+2026-11-26 10:07:10,generated,LinkedIn post,SME owner,Gemini,,"Managing payroll for multiple clients should not mean managing multiple logins and endless spreadsheets. 
+
+Accounting and bookkeeping firms in Metro Manila and Cebu now have a better way to handle client payroll. LedgerLoop brings all your client companies into one dashboard. 
+
+Your firm gets a 20% partner discount on every client subscription. We also provide free training for your staff and assign a dedicated partner manager to your team. 
+
+Our software computes SSS, PhilHealth, Pag-IBIG and withholding tax contributions using the current published tables, keeping your clients accurate and compliant with current tables. Payslips go straight to employee emails and the mobile app, and bank file exports make payroll release simple. 
+
+We are looking for 15 new partner firms to join us by 31 March 2027. 
+
+Visit our partner page to apply and give your team hours saved every cutoff. 
+
+#PayrollPH #AccountingPhilippines #BookkeepingPH #HRTech #LedgerLoop"
+2026-11-26 10:07:13,generated,Sales email,SME owner,Gemini,,"Subject: Run payroll for all your clients from one dashboard
+
+Hi [First name],
+
+Managing payroll for multiple clients across spreadsheets and separate logins takes hours every cutoff. 
+
+LedgerLoop helps accounting firms run payroll faster with one dashboard for all your client companies. You get accurate computations using current published tables, bank file export, and government reports generated in the required formats. 
+
+Our partner program gives [Company] a 20 percent discount on every client subscription, free training for your staff, and a dedicated partner manager. 
+
+Setup and data migration are secure, and switching is easy. 
+
+To apply, simply reply to this email or visit our partner page by 31 March 2027.
+
+Best regards,
+The LedgerLoop Team"
+2026-11-26 10:07:19,generated,Social ad,SME owner,Gemini,,"HEADLINE: Manage client payroll in one dashboard
+PRIMARY TEXT: Get a 20 percent discount, free training for your staff, and one dashboard for all your clients.
+DESCRIPTION: Join our partner program today
+CALL TO ACTION BUTTON: Learn more"
+2026-11-26 10:07:25,generated,SEO & A/B ideas,SME owner,Gemini,,"SEO KEYWORDS:
+payroll software for accountants philippines, accounting firm partner program, payroll partner program, cloud payroll for accounting firms, multiple client payroll dashboard, ledgerloop partner program, accounting software philippines, payroll outsourcing software
+
+A/B HEADLINES:
+
+A: Manage all your clients on one payroll dashboard
+B: Cut your firm's payroll time in half
+Reason: Tests whether firms respond better to centralisation or time savings.
+
+A: Earn a 20 percent partner discount on every client subscription
+B: Grow your accounting practice with LedgerLoop
+Reason: Compares a specific financial benefit with a broader business growth message.
+
+A: Free payroll software training for your accounting staff
+B: Get a dedicated partner manager for your firm
+Reason: Tests which support benefit—staff training or personal assistance—attracts managing partners more.
+
+META DESCRIPTION:
+Join the LedgerLoop Partner Program for Philippine accounting firms. Manage all clients on one dashboard, enjoy a 20% discount, and get free training."
+2026-11-26 10:07:36,generated,Image,SME owner,Saved fallback image,,"Two Filipino accounting partners collaborating over a clean laptop screen in a bright modern Makati office. Natural daytime lighting, Loop Blue and Mint accent colours, Slate clothing details. Clean minimalist desk, simple icons visible on a secondary tablet. Professional, calm, real workplace style, no stock handshakes."
+2026-11-26 10:08:40,generated,LinkedIn post,Gen Z consumer,Gemini,,"Running payroll for multiple clients should not mean managing twenty different spreadsheets. 
+
+Accounting firms in Metro Manila and Cebu are switching to LedgerLoop. Our partner program gives your firm one dashboard for all client companies. 
+
+You get a 20 percent partner discount on every client subscription. Your team gets free training on the software, plus a dedicated partner manager to help you onboard every client smoothly. 
+
+LedgerLoop handles the heavy lifting. We compute SSS, PhilHealth, Pag-IBIG and withholding tax contributions using the current published tables. We generate government reports in the required formats and export bank files for quick payroll release. 
+
+About 450 companies already run their payroll on our cloud software. Join them and save hours every cutoff. 
+
+Ready to grow your practice? Visit our partner page to apply or reply directly to this post to speak with our team. 
+
+#PayrollPH #AccountingPhilippines #HRTech #CPA #SmallBusinessPH"
+2026-11-26 10:08:43,generated,Sales email,Gen Z consumer,Gemini,,"Subject: One dashboard for all your payroll clients
+
+Hi [First name],
+
+Managing payroll across multiple clients in spreadsheets takes hours every cutoff. 
+
+LedgerLoop gives your team one dashboard for all client companies. It computes SSS, PhilHealth, Pag-IBIG, and withholding tax using the current published tables, and generates government reports in the required formats.
+
+Our partner program includes a 20% partner discount on every client subscription, free training for your staff, and a dedicated partner manager. You get accurate, secure payroll and local support for your clients, while saving hours of work.
+
+To apply, just reply to this email or visit our partner page.
+
+Best regards,
+The LedgerLoop Team"
+2026-11-26 10:08:46,generated,Social ad,Gen Z consumer,Gemini,,"HEADLINE: Manage all clients in one dashboard
+PRIMARY TEXT: Get a 20% partner discount and free training for your firm. Grow your accounting practice with LedgerLoop. 💻
+DESCRIPTION: Join our partner program
+CALL TO ACTION BUTTON: Learn more"
+2026-11-26 10:08:54,generated,SEO & A/B ideas,Gen Z consumer,Gemini,,"SEO KEYWORDS: payroll software for accountants, accounting firm payroll partner, outsourced payroll Philippines, accountant dashboard payroll, payroll reseller program, bookkeeping firm software, LedgerLoop partner program, Metro Manila accountants
+
+A/B HEADLINES:
+Pair 1:
+A: Manage all your payroll clients from one dashboard
+B: One dashboard for every payroll client your firm handles
+Reason: Tests clarity of the primary benefit for busy accounting firms.
+
+Pair 2:
+A: Get a 20% partner discount on every client subscription
+B: Enjoy 20% off client subscriptions with the LedgerLoop partner program
+Reason: Compares direct mention of savings versus program membership.
+
+Pair 3:
+A: Free training and a dedicated partner manager for your accounting staff
+B: Boost your firm with free staff training and a dedicated partner manager
+Reason: Contrasts practical support details with a benefit-led statement.
+
+META DESCRIPTION: Join the LedgerLoop partner program for accounting firms in the Philippines. Enjoy one dashboard for all clients, a 20% discount, and free staff training."
+2026-11-26 10:09:03,generated,Image,Gen Z consumer,Saved fallback image,,"A young Filipino accountant in a Makati office, looking calmly at a clean laptop screen showing a simple software dashboard. Natural daylight. Colour palette uses Loop Blue, Mint, and Slate. Real office setting, simple icons visible on screen, authentic and professional style. No text or logos."
+2026-11-26 10:21:46,generated,LinkedIn post,General audience,Gemini,,"From our family kitchen to Pasig City, we are growing. 
+
+Since 2016, Tinapay Tayo has baked Filipino breads and pastries fresh every morning from 4 a.m. Now, we are excited to open our 4th branch at 88 Ube Street, Kapitolyo, Pasig on 12 December 2026 at 6 a.m. 
+
+Whether you are looking for morning bread for your household or a reliable supplier for your local office and school, we are here for you. Our bakers start early so you can always enjoy our family recipe, whether you drop by our branches in Maginhawa, Cubao, Marikina, or our new home in Pasig. 
+
+To celebrate our opening day, we are giving away free Classic Pandesal (10 pieces) for the first 200 customers. Plus, enjoy 10% off all breads from 12 to 14 December 2026. 
+
+Visit us on opening day and become part of our growing community of suki. 
+
+#TinapayTayo #PasigEats #KapitolyoPasig #OfficeMerienda #FilipinoBread"
+2026-11-26 10:21:48,generated,Sales email,General audience,Gemini,,"Subject: Tinapay Tayo is coming to Pasig!
+
+Hi [First name],
+
+Good news for your team at [Company]! Tinapay Tayo Bakery is opening our fourth branch at 88 Ube Street, Kapitolyo, Pasig on 12 December 2026 at 6 a.m. 
+
+We know how much your office values a reliable daily bread order and a warm merienda for meetings and events. Our bakers start at 4 a.m. to make sure you get bread that is fresh every morning. 
+
+To celebrate our new home, we have an opening offer from 12 to 14 December 2026: enjoy 10% off all breads. Plus, be one of the first 200 customers on opening day to get free Classic Pandesal, 10 pieces. 
+
+Drop by our new Pasig branch or reply to this email to set up your office deliveries. 
+
+Thank you, and enjoy!
+The Tinapay Tayo Team"
+2026-11-26 10:21:55,generated,Social ad,General audience,Gemini,,"HEADLINE: Pasig, Tinapay Tayo is here!
+PRIMARY TEXT: Mainit pa! Visit our new Pasig branch on 12 Dec at 6 a.m. Free Classic Pandesal for the first 200 customers.
+DESCRIPTION: Fresh every morning at 88 Ube Street
+CALL TO ACTION BUTTON: Get directions"
+2026-11-26 10:22:02,generated,SEO & A/B ideas,General audience,Gemini,,"SEO KEYWORDS: Tinapay Tayo Pasig, bakery in Kapitolyo Pasig, fresh pandesal Pasig, Ube Cheese Pandesal, Filipino bakery Metro Manila, affordable merienda Pasig, fresh bread delivery, Tinapay Tayo branches
+
+A/B HEADLINES:
+A: Mainit pa! Tinapay Tayo is opening in Pasig on 12 December!
+B: Free Classic Pandesal for our first 200 customers in Pasig on 12 December!
+Reason: We are testing whether a warm greeting or a specific freebie drives more early engagement from local residents.
+
+A: 10% off all breads at our new Pasig branch from 12 to 14 December!
+B: Visit our new Pasig branch at 88 Ube Street, Kapitolyo starting 12 December.
+Reason: This test compares a direct discount incentive against location and date-based informational interest.
+
+A: Calling all suki in Pasig: Tinapay Tayo opens at 6 a.m. on 12 December!
+B: Get your favorite Ube Cheese Pandesal at our newest Pasig branch!
+Reason: We want to see if community identity (suki) performs better than specific product cravings for the new branch launch.
+
+META DESCRIPTION: Tinapay Tayo opens its 4th branch at 88 Ube Street, Kapitolyo, Pasig on 12 December 2026 at 6 a.m. Get free Classic Pandesal and 10% off all breads!"
+2026-11-26 10:22:14,generated,Image,General audience,Pollinations,,"Warm morning light shining on a wooden table covered in flour, showing fresh Classic Pandesal and Ube Cheese Pandesal straight out of the oven. Natural family bakery setting in Pandesal Brown and Ube Purple tones over a cream background. Simple and homey style, no text, no logos."
+2026-11-26 10:36:29,generated,LinkedIn post,Café / restaurant owner,Gemini,,"Your customers want cold coffee that tastes amazing every single time. 
+
+We made it easy for your kitchen. Introducing Isla Cold Brew Concentrate, launching on 1 December 2026. Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix 1 part concentrate to 2 parts water or milk. 
+
+We roast and brew it right here in Iloilo City using our Guimaras Sunrise beans, steeped for 18 hours. You get fresh, consistent quality with zero brewing equipment needed, which keeps your prep simple and your margins strong. 
+
+Stock it for the holidays. Buy 2 bottles and get free delivery anywhere in Western Visayas. This offer runs until 31 December 2026. 
+
+Send us a message to add a case to your next wholesale delivery. 
+
+#KapeIsla #IlonggoCoffee #ColdBrew #CafePartners #SmallBatch"
+2026-11-26 10:36:37,generated,Sales email,Café / restaurant owner,Gemini,,"Subject: New Isla Cold Brew Concentrate for your menu
+
+Hi Maria,
+
+Your customers are going to love this for the holidays. We are launching our new Isla Cold Brew Concentrate on 1 December 2026. 
+
+It is made from our Guimaras Sunrise beans, roasted and brewed in Iloilo, and steeped for 18 hours. One 1-litre bottle costs PHP 380 and makes 8 glasses when you mix one part concentrate to two parts water or milk. It gives you consistent quality and helps your margins without extra prep time. 
+
+Try it out with our launch offer: buy 2 bottles, get free delivery anywhere in Western Visayas until 31 December 2026. 
+
+Reply to this email to add a case to your next delivery.
+
+Salamat,
+The Kape Isla Team"
+2026-11-26 10:36:45,generated,Social ad,Café / restaurant owner,Gemini,,"HEADLINE: New cold brew for your cafe
+PRIMARY TEXT: Brewed 18 hours in Iloilo using Guimaras Sunrise beans. Make 8 glasses per 1 L bottle for PHP 380.
+DESCRIPTION: Buy 2 bottles, free delivery
+CALL TO ACTION BUTTON: Order now"
+2026-11-26 10:36:53,generated,SEO & A/B ideas,Café / restaurant owner,Gemini,,"SEO KEYWORDS:
+cold brew concentrate wholesale, Ilonggo cold brew, Guimaras Sunrise coffee, wholesale coffee Iloilo, café cold brew supply, Philippine coffee beans, bulk cold brew concentrate, Kape Isla wholesale
+
+A/B HEADLINES:
+A: Add cold brew to your menu in time for the holidays
+B: Serve Ilonggo cold brew without the extra equipment
+Reason: Tests whether the café owner responds more to holiday timing or operational ease.
+
+A: Isla Cold Brew Concentrate is here
+B: Brew 8 glasses from every 1 L bottle
+Reason: Tests the appeal of the new product announcement versus the practical yield and value.
+
+A: Made from Guimaras Sunrise beans and steeped 18 hours
+B: Get free delivery on wholesale cold brew this December
+Reason: Tests the draw of origin and craft versus the launch offer.
+
+META DESCRIPTION:
+Stock Isla Cold Brew Concentrate for your café this December. Made in Iloilo from Guimaras Sunrise beans. Buy 2 bottles for free delivery until 31 December."
+2026-11-26 10:37:07,generated,Image,Café / restaurant owner,Pollinations,,"Real hands pouring a 1 L glass bottle of dark cold brew concentrate into a clear glass with ice, set on a warm wooden café table, morning natural light, colours of Kape Brown, Palay Green, and Sand Cream, realistic photo style showing Philippine island atmosphere"
+2026-11-26 10:38:32,published,LinkedIn post,Café / restaurant owner,Gemini,Telegram,"Your customers want cold coffee that tastes amazing every single time. 
+
+We made it easy for your kitchen. Introducing Isla Cold Brew Concentrate, launching on 1 December 2026. Each 1 L bottle costs PHP 380 and makes 8 glasses. Just mix 1 part concentrate to 2 parts water or milk. 
+
+We roast and brew it right here in Iloilo City using our Guimaras Sunrise beans, steeped for 18 hours. You get fresh, consistent quality with zero brewing equipment needed, which keeps your prep simple and your margins strong. 
+
+Stock it for the holidays. Buy 2 bottles and get free delivery anywhere in Western Visayas. This offer runs until 31 December 2026. 
+
+Send us a message to add a case to your next wholesale delivery. 
+
+#KapeIsla #IlonggoCoffee #ColdBrew #CafePartners #SmallBatch"

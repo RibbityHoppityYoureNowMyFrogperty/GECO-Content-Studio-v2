@@ -1,0 +1,13 @@
+# App colours. NAVY = #070F48 (sampled from the GECO logo area). Change it here and in assets/style.css.
+[theme]
+base = "light"
+primaryColor = "#070F48"              # buttons, tabs, focus outline
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF0F8"  # light panels (expanders, tables)
+textColor = "#111827"
+
+[theme.sidebar]
+backgroundColor = "#070F48"           # navy sidebar
+secondaryBackgroundColor = "#1B2466"  # boxes inside the sidebar (a lighter navy)
+textColor = "#FFFFFF"                 # white text on navy
+primaryColor = "#5B7BFF"              # ticks and highlights in the sidebar
