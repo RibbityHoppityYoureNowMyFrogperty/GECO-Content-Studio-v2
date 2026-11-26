@@ -60,6 +60,27 @@ def split_subject(email_text: str) -> tuple[str, str]:
     return "A message from our team", email_text.strip()
 
 
+def _send_via_resend(to: str, subject: str, body: str, image: bytes | None) -> str:
+    """Send through Resend's web API (HTTPS). Without your own domain, Resend's free test sender
+    can only deliver to the email address you signed up to Resend with."""
+    payload = {
+        "from": f"{secret('EMAIL_SENDER_NAME') or 'GECO Content Studio'} <onboarding@resend.dev>",
+        "to": [to],
+        "subject": subject,
+        "text": body,
+    }
+    if image:
+        payload["attachments"] = [{"filename": "image.png", "content": base64.b64encode(image).decode()}]
+    r = requests.post("https://api.resend.com/emails", json=payload, timeout=30,
+                      headers={"Authorization": f"Bearer {secret('RESEND_API_KEY')}"})
+    if r.status_code == 403 and "own email" in r.text:
+        raise RuntimeError("Resend's free test sender can only send to the email you signed up to Resend with. "
+                           "Put that address in 'Send to'.")
+    if r.status_code >= 300:
+        raise RuntimeError(f"Resend error {r.status_code}: {r.text[:300]}")
+    return f"Email sent to {to} (via Resend)"
+
+
 def _send_via_brevo(to: str, subject: str, body: str, image: bytes | None) -> str:
     """Send through Brevo's web API (HTTPS, port 443). Works on networks that block email ports."""
     payload = {
@@ -79,7 +100,9 @@ def _send_via_brevo(to: str, subject: str, body: str, image: bytes | None) -> st
 
 
 def send_email(to: str, subject: str, body: str, image: bytes | None = None) -> str:
-    """Use Brevo if BREVO_API_KEY is set; otherwise send through Gmail's mail server."""
+    """Use Resend or Brevo if their key is set; otherwise send through Gmail's mail server."""
+    if secret("RESEND_API_KEY"):
+        return _send_via_resend(to, subject, body, image)
     if secret("BREVO_API_KEY"):
         return _send_via_brevo(to, subject, body, image)
     sender = secret("GMAIL_ADDRESS")

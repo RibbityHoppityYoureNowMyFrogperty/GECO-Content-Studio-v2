@@ -295,7 +295,8 @@ with tab_publish:
         st.subheader(":material/mail: Email")
         mail_ready = status["Email"]
         if not mail_ready:
-            st.warning("Add BREVO_API_KEY (or GMAIL_ADDRESS and GMAIL_APP_PASSWORD) to secrets.toml to enable.")
+            st.warning("Add RESEND_API_KEY (or BREVO_API_KEY, or GMAIL_ADDRESS and GMAIL_APP_PASSWORD) "
+                       "to secrets.toml to enable.")
         subject, body = split_subject(output_text("Sales email")) if "Sales email" in ss.outputs else ("", "")
         to = st.text_input("Send to", placeholder="name@example.com")
         subject = st.text_input("Subject", subject, key=f"mail_subject_{hash(subject)}")
